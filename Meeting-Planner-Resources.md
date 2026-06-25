@@ -174,9 +174,9 @@ We're pleased to announce a DRAFT schedule for TPAC breakout sessions on Monday,
 Please note that we have avoided scheduling breakout sessions on Thursday afternoon in order to leave space for session proposals inspired by discussion during TPAC.
 
 Here are the draft schedules for breakouts on Monday, Tuesday, and Wednesday:<br/>
- @@<br/>
- @@<br/>
- @@
+https://www.w3.org/calendar/tpac2026/breakout-sessions/#d20261026<br/>
+https://www.w3.org/calendar/tpac2026/breakout-sessions/#d20261027<br/>
+https://www.w3.org/calendar/tpac2026/breakout-sessions/#d20261028
 
 Note that on Monday and Tuesday, group sessions and breakout sessions both appear in the schedule, but they do not overlap. 
 
@@ -219,9 +219,9 @@ Dear TPAC registrants,
 We're pleased to announce a stable schedule for TPAC breakout sessions allocated to slots on Monday, Tuesday, and Wednesday. Please note that we have avoided scheduling breakout sessions on Thursday afternoon and Friday morning in order to leave space for session proposals inspired by discussion during TPAC.
 
 Here are the stable schedules for breakouts on Monday, Tuesday, and Wednesday:<br/>
- @@<br/>
- @@<br/>
- @@
+https://www.w3.org/calendar/tpac2026/breakout-sessions/#d20261026<br/>
+https://www.w3.org/calendar/tpac2026/breakout-sessions/#d20261027<br/>
+https://www.w3.org/calendar/tpac2026/breakout-sessions/#d20261028
 
 Please note that since our announcement of the draft schedule we made several changes to accommodate additional requests. 
 
