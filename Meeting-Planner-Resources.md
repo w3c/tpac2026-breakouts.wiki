@@ -99,7 +99,7 @@ Alexandra Lacourba, on behalf of Ian Jacobs and François Daoust
 
 Dear Chairs / Advisory Committee Representative / TPAC Registrants, 
 
-TPAC 2026 [1] is only about 8 weeks away! If you plan to propose a breakout session, please take a moment to do so and help generate momentum for the week's agenda. We would like to receive most breakout session proposals no later than 8 October so that we may reduce the risk of conflicts as we allocate them to Monday, Tuesday, and Wednesday breakout slots. We expect to use the Thursday and Friday breakout slots for session proposals we receive once TPAC is underway.
+TPAC 2026 [1] is only about 6 weeks away! If you plan to propose a breakout session, please take a moment to do so and help generate momentum for the week's agenda. We would like to receive most breakout session proposals no later than 8 October so that we may reduce the risk of conflicts as we allocate them to Monday, Tuesday, and Wednesday breakout slots. We expect to use the Thursday and Friday breakout slots for session proposals we receive once TPAC is underway.
 
 To view proposed sessions:<br/>
    https://github.com/w3c/tpac2026-breakouts/issues
