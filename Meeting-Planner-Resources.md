@@ -31,12 +31,12 @@
   * Any last-minute changes?
   * Join and watch #tpac-help
   * Set up IRC bots
-  * Assign any new proposals made during TPAC to breakout slots on Thursday afternoon.
+  * Assign any new proposals made during TPAC to breakout slots on Thursday afternoon or Friday morning.
 * 29 October
   * At noon local time: update schedule with any sessions proposed since 26 October
   * Join and watch #tpac-help
   * Set up IRC bots
-  * Assign any new proposals made during TPAC to breakout slots on Thursday afternoon.
+  * Assign any new proposals made during TPAC to breakout slots on Thursday afternoon or Friday morning.
 * 10 November
   * [Post-TPAC thank you and request for minutes](#post-tpac-thank-you-and-request-for-minutes)
 
