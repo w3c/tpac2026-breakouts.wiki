@@ -171,7 +171,7 @@ Alexandra Lacourba, on behalf of Ian Jacobs and François Daoust
 Dear TPAC Breakout Session Chairs,
 
 We're pleased to announce a DRAFT schedule for TPAC breakout sessions on Monday, Tuesday, and Wednesday. 
-Please note that we have avoided scheduling breakout sessions on Thursday afternoon in order to leave space for session proposals inspired by discussion during TPAC.
+Please note that we have avoided scheduling breakout sessions on Thursday afternoon and Friday morning in order to leave space for session proposals inspired by discussion during TPAC.
 
 Here are the draft schedules for breakouts on Monday, Tuesday, and Wednesday:<br/>
 https://www.w3.org/calendar/tpac2026/breakout-sessions/#d20261026<br/>
