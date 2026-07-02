@@ -54,7 +54,10 @@ We look forward to seeing you at TPAC 2026 [1], 26-30 October in Dublin, Ireland
 
 TPAC Breakouts provide a great opportunity for participants to organize discussion among the full W3C community about new or existing Web and W3C topics.
 
-New this year: We have more breakout slots (10, compared to 9 last year). 
+New this year: 
+
+* We have more breakout slots (10, compared to 9 last year). 
+* @@Talk about mini-workshops
 
 You can help us by making sure your sessions are intended for community discussion of topics. Sessions should not be used for group meetings or as extra time for their group meeting agendas. 
 
