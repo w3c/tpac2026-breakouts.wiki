@@ -52,7 +52,7 @@ Dear Chairs / Advisory Committee Representative,
 
 We look forward to seeing you at TPAC 2026 [1], 26-30 October in Dublin, Ireland.
 
-TPAC Breakouts provide a great opportunity for participants to organize discussion among the full W3C community about new or existing Web and W3C topics. This year we have added one more day for breakout sessions. 
+TPAC Breakouts provide a great opportunity for participants to organize discussion among the full W3C community about new or existing Web and W3C topics. This year we have breakout sessions each day of the week. 
 
 You can help us by making sure your sessions are intended for community discussion of topics. Sessions should not be used for group meetings or as extra time for their group meeting agendas. 
 
