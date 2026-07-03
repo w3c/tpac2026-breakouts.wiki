@@ -86,7 +86,7 @@ For other questions about TPAC, please write to <[w3t-tpregister@w3.org](mailto:
 With kind regards,<br/>
 Alexandra Lacourba, on behalf of Ian Jacobs and François Daoust
 
-[1] hhttps://www.w3.org/news-events/tpac/2026/<br/>
+[1] https://www.w3.org/news-events/tpac/2026/<br/>
 [2] https://www.w3.org/calendar/tpac2026/breakout-sessions/
 
 ## Reminder of Call for TPAC Breakouts
