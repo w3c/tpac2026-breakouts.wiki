@@ -1,8 +1,8 @@
 # Calendar 
 
-* 8 July
+* 9 July
   * Registration opens
-* 13 July
+* 15 July
   * [Call for TPAC Breakouts](#call-for-tpac-breakouts)
 * 21 July 
   * At Strategy call raise topic of breakouts and role of Strategy team surfacing hot topics.
