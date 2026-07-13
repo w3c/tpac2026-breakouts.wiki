@@ -73,7 +73,7 @@ Before proposing a session, please see good practices for session chairs and how
 To propose a session:<br/>
    https://github.com/w3c/tpac2026-breakouts/issues/new?assignees=&labels=session&projects=&template=session.yml
 
-Session proposals received before 8 October will be allocated to the breakout slots on Monday, Tuesday, and Wednesday. We urge participants to propose breakout sessions by 8 October so that the meeting planners can work to resolve scheduling conflicts. On 13 October we expect to announce the breakout schedule for the first three days of the week.
+Session proposals received before 8 October will be allocated to the breakout slots on Monday, Tuesday, and Wednesday. We urge participants to propose breakout sessions by 8 October so that the meeting planners can try to resolve scheduling conflicts. On 13 October we expect to announce the breakout schedule for the first three days of the week.
 
 Some TPAC attendees have indicated that they would like the option of scheduling breakout sessions in response to discussions that take place at TPAC. For that reason, once TPAC has started attendees may propose additional breakout sessions. We will allocate those sessions to the Thursday afternoon and Friday morning breakout slots. We will allocate the sessions to those slots as we receive them.
 
