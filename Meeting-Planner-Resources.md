@@ -5,7 +5,7 @@
 * 15 July
   * [Call for TPAC Breakouts](#call-for-tpac-breakouts)
 * 21 July 
-  * At Strategy call raise topic of breakouts and role of Strategy team surfacing hot topics.
+  * At Strategy call raise topic of breakouts and role of Strategy team surfacing hot topics. (See [minutes](https://www.w3.org/2026/07/21-strat-minutes.html#24ba)).
 * 14 September
   * [Reminder of Call for TPAC Breakouts](#reminder-of-call-for-tpac-breakouts)
 * 1 October
