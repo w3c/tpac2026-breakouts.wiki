@@ -139,6 +139,8 @@ TPAC 2026 [1] is just a few weeks away! If you plan to propose a breakout sessio
 We have already received around @@ proposals:<br/>
    https://github.com/w3c/tpac2026-breakouts/issues
 
+@@TODO: Mention a few proposed breakouts related to the TPAC strategic themes@@
+
 If any of those sessions are of particular interest to you, we encourage you to express support through GitHub emojis.
 
 For information about good practices, proposing a session, and more, see:<br/>
