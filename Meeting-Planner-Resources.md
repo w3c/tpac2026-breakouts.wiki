@@ -219,10 +219,9 @@ Here are the stable schedules for breakouts:<br/>
 Please note that since our announcement of the draft schedule we made several changes to accommodate additional requests. 
 
 For session details (including room name and Zoom information), please subscribe to the breakout session calendar,
-which we will update in case of any changes:<br/>
-  https://www.w3.org/calendar/tpac2026/breakout-sessions/
+which we will update in case of any changes.
 
-We will also update the calendar with any sessions proposed during TPAC. We do not expect to send a separate announcement regarding additional sessions.
+We will also update the calendar with any sessions proposed during TPAC. We do not expect to send a separate announcement regarding additional sessions, so please check the calendar periodically.
 
 Please do not share Zoom links on social media (to avoid unwanted disruptions).
 
