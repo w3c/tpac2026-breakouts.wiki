@@ -191,8 +191,8 @@ A slide template is available if you wish to use it:<br/>
    https://www.w3.org/2026/Talks/TPAC/Templates/
 
 Upcoming schedule:
-* 19 October: Announcement of stable breakout calendar. Room name and Zoom information will be available in the TPAC breakout calendar
-* 21 October: Announcement with reminder of key actions during your session
+* 19 October: Announcement to TPAC attendees of stable breakout calendar. Room name and Zoom information will be available in the TPAC breakout calendar
+* 21 October: Announcement to breakout session Chairs with reminder of key actions during your session
 
 As a reminder, we will allocate any additional session proposals we receive during TPAC to the calendar as we receive them.
 
@@ -206,32 +206,25 @@ Ian and François
 
 ## Stable breakout schedule available
 **From**: Ian<br/>
-**Subject**: Stable schedule for TPAC 2026 breakout sessions on Monday, Tuesday, Wednesday<br/>
+**Subject**: Stable schedule for TPAC 2026 breakout sessions<br/>
 **Bcc**: Registrants (list available from big meetings info in database)
 
 Dear TPAC registrants,
 
-We're pleased to announce a stable schedule for TPAC breakout sessions allocated to slots on Monday, Tuesday, and Wednesday. Please note that we have avoided scheduling breakout sessions on Thursday afternoon and Friday morning in order to leave space for session proposals inspired by discussion during TPAC.
+We're pleased to announce a stable schedule for TPAC breakout sessions. Please note that we have avoided scheduling breakout sessions on Thursday afternoon and Friday morning in order to leave space for session proposals inspired by discussion during TPAC, but we have already scheduled a small number on those days to meet other requirements.
 
-Here are the stable schedules for breakouts on Monday, Tuesday, and Wednesday:<br/>
-https://www.w3.org/calendar/tpac2026/breakout-sessions/#d20261026<br/>
-https://www.w3.org/calendar/tpac2026/breakout-sessions/#d20261027<br/>
-https://www.w3.org/calendar/tpac2026/breakout-sessions/#d20261028
+Here are the stable schedules for breakouts:<br/>
+   https://www.w3.org/calendar/tpac2026/breakout-sessions/
 
 Please note that since our announcement of the draft schedule we made several changes to accommodate additional requests. 
 
-For session details (including room name and zoom information), please subscribe to the breakout session calendar,
+For session details (including room name and Zoom information), please subscribe to the breakout session calendar,
 which we will update in case of any changes:<br/>
   https://www.w3.org/calendar/tpac2026/breakout-sessions/
 
-We will also update the calendar with any sessions proposed during TPAC and allocated to the Thursday and Friday breakout slots. We do not expect to send a separate announcement of the Thursday and Friday breakout sessions.
+We will also update the calendar with any sessions proposed during TPAC. We do not expect to send a separate announcement regarding additional sessions.
 
-Please do not share zoom links on social media (to avoid unwanted disruptions).
-
-Upcoming schedule:
-* 21 October: Announcement with reminder of key actions during your session
-* 26-28 October: Breakout sessions proposed before TPAC
-* 29, 30 October: Additional breakout sessions including those proposed during TPAC
+Please do not share Zoom links on social media (to avoid unwanted disruptions).
 
 With kind regards,<br/>
 Ian and François
@@ -243,7 +236,7 @@ Ian and François
 
 Dear TPAC Breakout Session Chairs,
 
-Room name, zoom, and other information about your TPAC 2026 breakout session is available in the TPAC breakout calendar:<br/>
+Room name, Zoom, and other information about your TPAC 2026 breakout session is available in the TPAC breakout calendar:<br/>
   https://www.w3.org/calendar/tpac2026/breakout-sessions/
 
 Thank you again for organization a session. We ask that you be sure to organize the agenda so that it is of interest to the broader TPAC community.
@@ -254,18 +247,18 @@ Before your session:
   https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs#how-to-update-a-session-description
 * If no session Chair will be in-person at TPAC, please let us know by responding privately to this message.
 * The meeting planners will arrange for minutes bots (zakim and rrsagent) to be up and running in the IRC channel named in your session description before your session starts. You will find there a default agenda (created with agenda+) that you can adjust as needed. For more on zakim, see:<br/>
-https://www.w3.org/2001/12/zakim-irc-bot.html
+   https://github.com/w3c/zakim
 
 A printed copy of this checklist will be available in each breakout room to help Chairs while they are running a session:<br>
 https://github.com/w3c/tpac-breakouts/wiki/Chair-checklist-during-a-breakout-session
 
 As a reminder, if you plan to record the session, it is a goal that only presentations be recorded, not discussion. Please see our recording policy for more information:<br/>
-https://github.com/w3c/tpac-breakouts/wiki/Policies#recording-sessions
+   https://github.com/w3c/tpac-breakouts/wiki/Policies#recording-sessions
 
 In addition, if you plan to record part of the session, you will need a Zoom host key to do so. Please reach out to either of us directly for the key.
 
 If you need help, you'll find us on #tpac-help on IRC:<br/>
-https://irc.w3.org/?channels=tpac-help
+   https://irc.w3.org/?channels=tpac-help
 
 With kind regards,<br/>
 Ian and François
