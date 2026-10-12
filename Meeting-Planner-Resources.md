@@ -20,7 +20,7 @@
   * At nearby Strategy call attention to breakout sessions
   * Assign initial list to a grid and add to calendar.
   * Share with Team to detect any comments and ask Team to sign up for any sessions (as assignees in the issues)
-  * Announce [Draft TPAC breakout schedule available](#draft-breakout-schedule-available) for M-W
+  * Announce [Draft breakout schedule available](#draft-breakout-schedule-available) for M-W
 * 19 October
   * Add zoom links to stable schedule
   * Change calendar entries to confirmed
