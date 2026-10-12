@@ -204,7 +204,7 @@ Ian and François
 [1] https://www.w3.org/calendar/tpac2026/
 
 
-## Stable TPAC breakout schedule available
+## Stable breakout schedule available
 **From**: Ian<br/>
 **Subject**: Stable schedule for TPAC 2026 breakout sessions on Monday, Tuesday, Wednesday<br/>
 **Bcc**: Registrants (list available from big meetings info in database)
