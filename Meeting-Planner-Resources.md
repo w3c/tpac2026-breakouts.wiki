@@ -160,7 +160,7 @@ Alexandra Lacourba, on behalf of Ian Jacobs and François Daoust
 
 [1] https://www.w3.org/news-events/tpac/2026/
 
-## Draft TPAC breakout schedule available
+## Draft breakout schedule available
 
 **From**: Ian<br/>
 **Subject**: Draft schedule for TPAC 2026 breakout sessions<br/>
