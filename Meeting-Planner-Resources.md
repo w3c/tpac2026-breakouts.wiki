@@ -163,20 +163,17 @@ Alexandra Lacourba, on behalf of Ian Jacobs and François Daoust
 ## Draft TPAC breakout schedule available
 
 **From**: Ian<br/>
-**Subject**: Draft schedule for TPAC 2026 breakout sessions on Monday, Tuesday, Wednesday<br/>
+**Subject**: Draft schedule for TPAC 2026 breakout sessions<br/>
 **Bcc**: TPAC Breakout Session Chairs (Emails available spreadsheet for breakouts)
 
 Dear TPAC Breakout Session Chairs,
 
-We're pleased to announce a DRAFT schedule for TPAC breakout sessions on Monday, Tuesday, and Wednesday. 
-Please note that we have avoided scheduling breakout sessions on Thursday afternoon and Friday morning in order to leave space for session proposals inspired by discussion during TPAC.
+We're pleased to announce a DRAFT schedule for TPAC breakout sessions based on proposals we have received so far. Please note that we have avoided scheduling breakout sessions on Thursday afternoon and Friday morning in order to leave space for session proposals inspired by discussion during TPAC, but we have already scheduled a small number on those days to meet other requirements.
 
-Here are the draft schedules for breakouts on Monday, Tuesday, and Wednesday:<br/>
-https://www.w3.org/calendar/tpac2026/breakout-sessions/#d20261026<br/>
-https://www.w3.org/calendar/tpac2026/breakout-sessions/#d20261027<br/>
-https://www.w3.org/calendar/tpac2026/breakout-sessions/#d20261028
+Here is the draft schedule for breakouts:<br/>
+   https://www.w3.org/calendar/tpac2026/breakout-sessions/
 
-Note that on Monday and Tuesday, group sessions and breakout sessions both appear in the schedule, but they do not overlap. 
+Please recall that no breakout sessions are scheduled at the same time as any group meetings.
 
 By 18 October (and as soon as you can), please:
  * Check the slot(s) assigned for your session(s). If you cannot live with it, please let us know.<br/>
@@ -191,13 +188,13 @@ By 26 October, please:
 Remote participation will be possible for all breakout sessions. Zoom information will be added to the TPAC calendar [1] no later than the beginning of TPAC week.
 
 A slide template is available if you wish to use it:<br/>
-https://www.w3.org/2026/Talks/TPAC/Templates/
+   https://www.w3.org/2026/Talks/TPAC/Templates/
 
 Upcoming schedule:
-* 13 October: Announcement of stable breakout calendar for the first three days. Room name and Zoom information will be available in the TPAC breakout calendar
+* 19 October: Announcement of stable breakout calendar. Room name and Zoom information will be available in the TPAC breakout calendar
 * 21 October: Announcement with reminder of key actions during your session
-* 26-28 October: Breakout sessions proposed before TPAC
-* 29, 30 October: Additional breakout sessions including those proposed during TPAC
+
+As a reminder, we will allocate any additional session proposals we receive during TPAC to the calendar as we receive them.
 
 Thanks again for leading a session!
 
