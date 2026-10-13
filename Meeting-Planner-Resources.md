@@ -222,7 +222,7 @@ We will also update the calendar with any sessions proposed during TPAC. We do n
 
 Please note: 
 
-* We have endeavored to leave some Thursday and Friday slots open for session proposals received during TPAC. 
+* We have endeavored to leave some Thursday and Friday slots open for session proposals received during TPAC. The calendar grid only shows assigned sessions but more rooms are available.
 * No breakout sessions are scheduled at the same time as any group meetings.
 * Remote participation will be possible for all breakout sessions.
 * Please do not share Zoom links on social media (to avoid unwanted disruptions).
