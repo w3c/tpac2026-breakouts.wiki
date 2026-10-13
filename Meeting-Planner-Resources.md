@@ -168,12 +168,15 @@ Alexandra Lacourba, on behalf of Ian Jacobs and François Daoust
 
 Dear TPAC Breakout Session Chairs,
 
-We're pleased to announce a DRAFT schedule for TPAC breakout sessions based on proposals we have received so far. Please note that we have avoided scheduling breakout sessions on Thursday afternoon and Friday morning in order to leave space for session proposals inspired by discussion during TPAC, but we have already scheduled a small number on those days to meet other requirements.
+We're pleased to announce a DRAFT schedule for TPAC breakout sessions based on proposals we have received so far:<br/>
+   https://www.w3.org/calendar/tpac2026/breakout-sessions/ 
 
-Here is the draft schedule for breakouts:<br/>
-   https://www.w3.org/calendar/tpac2026/breakout-sessions/
+Please note: 
 
-Please recall that no breakout sessions are scheduled at the same time as any group meetings.
+* We have endeavored to leave some Thursday and Friday slots open for session proposals received during TPAC. 
+* Room assignments are likely to change as we approach TPAC. Definitive room name and Zoom information will be available in the TPAC breakout calendar [1] no later than the beginning of TPAC week.
+* Remote participation will be possible for all breakout sessions.
+* No breakout sessions are scheduled at the same time as any group meetings.
 
 By 18 October (and as soon as you can), please:
  * Check the slot(s) assigned for your session(s). If you cannot live with it, please let us know.<br/>
@@ -185,16 +188,12 @@ By 26 October, please:
    https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs#preparation-for-the-session
  * Add to your session description in GitHub (not the calendar) any links to the agenda and/or slides.
 
-Remote participation will be possible for all breakout sessions. Zoom information will be added to the TPAC calendar [1] no later than the beginning of TPAC week.
-
 A slide template is available if you wish to use it:<br/>
    https://www.w3.org/2026/Talks/TPAC/Templates/
 
 Upcoming schedule:
-* 19 October: Announcement to TPAC attendees of stable breakout calendar. Room name and Zoom information will be available in the TPAC breakout calendar
+* 19 October: Announcement to TPAC attendees of stable breakout calendar. 
 * 21 October: Announcement to breakout session Chairs with reminder of key actions during your session
-
-As a reminder, we will allocate any additional session proposals we receive during TPAC to the calendar as we receive them.
 
 Thanks again for leading a session!
 
@@ -211,19 +210,22 @@ Ian and François
 
 Dear TPAC registrants,
 
-We're pleased to announce a stable schedule for TPAC breakout sessions. Please note that we have avoided scheduling breakout sessions on Thursday afternoon and Friday morning in order to leave space for session proposals inspired by discussion during TPAC, but we have already scheduled a small number on those days to meet other requirements.
-
-Here are the stable schedules for breakouts:<br/>
+We're pleased to announce a stable schedule for TPAC breakout sessions:<br/>
    https://www.w3.org/calendar/tpac2026/breakout-sessions/
 
-Please note that since our announcement of the draft schedule we made several changes to accommodate additional requests. 
+We encourage you to subscribe (via the calendar) to the breakout sessions that interest you:
 
-For session details (including room name and Zoom information), please subscribe to the breakout session calendar,
-which we will update in case of any changes.
+* Room and Zoom information will be available in the calendar entry for each session and you will receive updated information automatically.
+* Event subscriptions can help us assign breakout sessions to rooms based on capacity.
 
-We will also update the calendar with any sessions proposed during TPAC. We do not expect to send a separate announcement regarding additional sessions, so please check the calendar periodically.
+We will also update the calendar with any sessions proposed during TPAC. We do not expect to send a separate email announcement regarding calendar changes and additions once TPAC is underway, so please check the calendar periodically.
 
-Please do not share Zoom links on social media (to avoid unwanted disruptions).
+Please note: 
+
+* We have endeavored to leave some Thursday and Friday slots open for session proposals received during TPAC. 
+* No breakout sessions are scheduled at the same time as any group meetings.
+* Remote participation will be possible for all breakout sessions.
+* Please do not share Zoom links on social media (to avoid unwanted disruptions).
 
 With kind regards,<br/>
 Ian and François
