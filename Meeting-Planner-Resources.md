@@ -169,7 +169,7 @@ Alexandra Lacourba, on behalf of Ian Jacobs and François Daoust
 Dear TPAC Breakout Session Chairs,
 
 We're pleased to announce a DRAFT schedule for TPAC breakout sessions based on proposals we have received so far:<br/>
-   https://www.w3.org/calendar/tpac2026/breakout-sessions/ 
+   https://www.w3.org/calendar/tpac2026/breakout-sessions/grid/
 
 Please note: 
 
@@ -211,7 +211,7 @@ Ian and François
 Dear TPAC registrants,
 
 We're pleased to announce a stable schedule for TPAC breakout sessions:<br/>
-   https://www.w3.org/calendar/tpac2026/breakout-sessions/
+   https://www.w3.org/calendar/tpac2026/breakout-sessions/grid/
 
 We encourage you to subscribe (via the calendar) to the breakout sessions that interest you:
 
