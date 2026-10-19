@@ -213,7 +213,7 @@ Dear TPAC registrants,
 We're pleased to announce a stable schedule for TPAC breakout sessions:<br/>
    https://www.w3.org/calendar/tpac2026/breakout-sessions/grid/
 
-We encourage you to subscribe (via the calendar) to the breakout sessions that interest you:
+We encourage you to subscribe (via calendar entries) to the breakout sessions that interest you:
 
 * Room and Zoom information will be available in the calendar entry for each session and you will receive updated information automatically.
 * Event subscriptions can help us assign breakout sessions to rooms based on capacity.
@@ -223,7 +223,7 @@ We will also update the calendar with any sessions proposed during TPAC. We do n
 Please note: 
 
 * There were many proposals related to the agentic Web, and scheduling some in parallel was unavoidable given all of the week's activities. 
-* We have endeavored to leave some Thursday and Friday slots open for session proposals received during TPAC. The calendar grid only shows assigned sessions but more rooms are available (for a maximum of 10 breakouts per day).
+* We have left some Thursday and Friday slots open for session proposals received during TPAC. The calendar grid only shows assigned sessions but more rooms are available (for a maximum of 10 sessions per day).
 * No breakout sessions are scheduled at the same time as any group meetings.
 * Remote participation will be possible for all breakout sessions.
 * Please do not share Zoom links on social media (to avoid unwanted disruptions).
