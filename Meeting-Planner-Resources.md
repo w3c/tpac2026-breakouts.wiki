@@ -223,7 +223,7 @@ We will also update the calendar with any sessions proposed during TPAC. We do n
 Please note: 
 
 * There were many proposals related to the agentic Web, and scheduling some in parallel was unavoidable given all of the week's activities. 
-* We have endeavored to leave some Thursday and Friday slots open for session proposals received during TPAC. The calendar grid only shows assigned sessions but more rooms are available.
+* We have endeavored to leave some Thursday and Friday slots open for session proposals received during TPAC. The calendar grid only shows assigned sessions but more rooms are available (for a maximum of 10 breakouts per day).
 * No breakout sessions are scheduled at the same time as any group meetings.
 * Remote participation will be possible for all breakout sessions.
 * Please do not share Zoom links on social media (to avoid unwanted disruptions).
