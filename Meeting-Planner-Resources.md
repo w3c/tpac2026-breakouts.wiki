@@ -284,9 +284,10 @@ We would like to make it easy for the people who participated in your breakout a
 
 * Please check the quality of the minutes and make any critical corrections Note: If you used IRC for minutes, you may send updates to us by email to publish on w3.org.
 
-* Please make sure your meeting materials are publicly available. Where possible, we will copy meeting materials to w3.org for posterity.
+* Please make sure your meeting materials are publicly available. If you want to create a persistent copy of your minutes or meeting materials (e.g., slides), please create a pull request to add to the "minutes" folder of the breakouts repo:
+ https://github.com/w3c/tpac2026-breakouts/tree/main/minutes
 
-* If you recorded your session through Zoom, the recordings and transcripts are now linked from the session description on GitHub, the Breakouts Day page, and the calendar. We invite you to help us improve the quality of the automatically generated transcript, ideally by sending us an edited transcript. Please be reminded of our recording policy:<br/>
+* If you recorded your session through Zoom, the recordings and transcripts are now linked from the session description on GitHub and the calendar. We invite you to help us improve the quality of the automatically generated transcript, ideally by sending us an edited transcript. Please be reminded of our recording policy:<br/>
   https://github.com/w3c/tpac-breakouts/wiki/Policies#recording-sessions
 
 * If you wish to let people know where the discussion will continue (e.g., in a Community Group or mailing list), please add a comment to the GitHub issue for your session.
