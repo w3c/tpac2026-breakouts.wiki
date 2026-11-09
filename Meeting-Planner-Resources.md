@@ -282,7 +282,9 @@ We would like to make it easy for the people who participated in your breakout a
   For instructions on how to edit a session description, see:<br/>
      https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs#how-to-update-a-session-description
 
-* Please check the quality of the minutes and make any critical corrections Note: If you used IRC for minutes, you may send updates to us by email to publish on w3.org.
+* Please check the quality of the minutes and make any critical corrections.
+
+   Note: If you used IRC for minutes, you may send updates to us by email to publish on w3.org.
 
 * Please make sure your meeting materials are publicly available. If you want to create a persistent copy of your minutes or meeting materials (e.g., slides), please create a pull request to add to the "minutes" folder of the breakouts repo:
  https://github.com/w3c/tpac2026-breakouts/tree/main/minutes
