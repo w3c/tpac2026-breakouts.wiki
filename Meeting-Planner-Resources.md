@@ -272,7 +272,8 @@ Ian and François
 
 Dear TPAC 2026 Breakout Chairs,
 
-Thank you for running a TPAC breakout session [1]. 
+Thank you for running a TPAC breakout session:
+   https://github.com/w3c/tpac2026-breakouts/issues
 
 We would like to make it easy for the people who participated in your breakout and the broader W3C community to learn more. To that end:
 
@@ -303,5 +304,3 @@ We also welcome feedback on your experience organizing and running a breakout se
 
 Thank you and kind regards,<br/>
 Ian and François
-
-[1] https://github.com/w3c/tpac2026-breakouts/issues
