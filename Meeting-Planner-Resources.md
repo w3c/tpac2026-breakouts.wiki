@@ -299,7 +299,7 @@ We would like to make it easy for the people who participated in your breakout a
 * Please **do not close** the issue associated with your session!
 
 We also welcome feedback on your experience organizing and running a breakout session so that we may continue to improve TPAC. You can provide feedback via the general TPAC survey or directly to us if you prefer. For the survey, see:<br/>
-   https://www.w3.org/wbs/35125/tpac202610/
+   https://www.w3.org/wbs/35125/tpac2026/
 
 Thank you and kind regards,<br/>
 Ian and François
